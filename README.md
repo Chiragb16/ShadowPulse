@@ -42,9 +42,6 @@ Designed entirely in KiCad, the project demonstrates embedded hardware architect
 
 <img src="images/Board.png" alt="ShadowPulse PCB Layout" width="700"/>
 
-## Circuit Schematic
-
-<img src="images/Schematic.png" alt="ShadowPulse Schematic" width="900"/>
 
 ---
 
